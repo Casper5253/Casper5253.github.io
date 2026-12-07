@@ -8,8 +8,9 @@ role: Set the product and the rules, directed the agent team that built it, and 
 stack: [TypeScript, React, SQLite, Node.js, Playwright]
 order: 1
 home:
-  chapter: deliver
-  note: Shipped as a free desktop app for Windows and Mac, with a release pipeline and an install check before 1.0.
+  chapter: refine
+  note: Every change comes back through review, and the Needs you inbox is where I accept or send back the agents' work.
+  stack: [jotarium-landing, jotarium-review, jotarium-bestiary, jotarium-summoning, jotarium-achievements]
 links:
   - label: Jotarium.com
     url: https://jotarium.com

@@ -18,6 +18,9 @@ import jotariumReview from '../assets/jotarium/needs-you.png';
 import jotariumBestiary from '../assets/jotarium/bestiary.png';
 import jotariumSummoning from '../assets/jotarium/summoning.png';
 import jotariumAchievements from '../assets/jotarium/achievements.png';
+import talkTitle from '../assets/talk/title.png';
+import talkReview from '../assets/talk/review.png';
+import talkWorkspace from '../assets/talk/workspace.png';
 import wealthopsAsk from '../assets/wealthops/ask-mas.png';
 import wealthopsDashboard from '../assets/wealthops/dashboard.png';
 import livingWorldTurn from '../assets/living-world/play-turn.png';
@@ -159,6 +162,24 @@ export const ARTIFACTS = {
     title: 'Achievements', label: 'Progress on the profile',
     caption: 'The profile achievements on the synthetic talk save: 40 of 565 earned. The rest are the long tail of work milestones.',
     alt: 'Jotarium profile achievements page with 40 of 565 earned on the synthetic talk save.',
+  },
+  'talk-title': {
+    image: talkTitle, project: 'talk', print: true, dark: true,
+    title: 'Building with a team of agents', label: 'The title slide',
+    caption: 'The opening slide of the 27 November talk on the tooling and skills behind an in-control, efficient agentic building setup.',
+    alt: 'Dark title slide reading "Building with a team of agents" with the subtitle about tooling and skills.',
+  },
+  'talk-review': {
+    image: talkReview, project: 'talk', print: true,
+    title: 'Nobody checks their own work', label: 'Cross-model review',
+    caption: 'From the talk: Devin and DeepSeek build in separate worktrees, Codex from another model family reviews, and faults go back to the builder before anything merges.',
+    alt: 'Slide titled "Nobody checks their own work" showing a flow from lead to worktrees, builders, a Codex review step and a merge.',
+  },
+  'talk-workspace': {
+    image: talkWorkspace, project: 'talk', print: true,
+    title: 'Jotarium is where the agents and I meet', label: 'The shared workspace',
+    caption: 'From the talk: Jotarium sits between me and the agents, with ideas, tasks and the Needs you inbox on one side and agent updates over MCP on the other.',
+    alt: 'Slide titled "Jotarium is where the agents and I meet" with Me on the left, Jotarium in the middle, Agents on the right and supporting tools below.',
   },
   'wealthops-ask': {
     image: wealthopsAsk, project: 'wealthops', print: true,

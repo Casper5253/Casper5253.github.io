@@ -60,7 +60,7 @@ export const STAGES: Stage[] = [
     line: 'Put the first version in front of the people who will use it, listen carefully, and make it fit how they work rather than the general case.',
     body: [
       'This is where something generic becomes genuinely useful. Feedback shows what is missing, which assumptions were wrong, and what people reach for. I want it at every stage, not only at the end: show me what it should do, say or look like, and we change it. With today\'s tools, the change itself is rarely the hard part.',
-      'I work the same way on my own projects. Nothing an AI agent writes counts until a different model has reviewed it, and then I review the result myself. The film below went through three full cuts and four creative passes; this website went through four rounds of exploration and about forty versions before I approved its direction.',
+      'I work the same way on my own projects. Nothing an AI agent writes counts until a different model has reviewed it, and then I review the result myself. Jotarium, below, is built that way every day: the agents propose, a second model reviews, and I accept or send back each piece in its own Needs you inbox. This website went through four rounds of exploration and about forty versions before I approved its direction.',
     ],
     learned: 'Welcome feedback at every stage. A thing shaped by the people who use it goes further than one person\'s first idea.',
     formation: 'orbit',

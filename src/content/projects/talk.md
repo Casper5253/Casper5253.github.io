@@ -10,6 +10,7 @@ order: 14
 home:
   chapter: learn
   note: The field report from the first year of building with agents.
+  stack: [talk-title, talk-review, talk-workspace]
 caseStudy: false
 noImage: A public talk; the slides are the artifact.
 links:

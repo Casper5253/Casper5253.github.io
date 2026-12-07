@@ -10,7 +10,6 @@ order: 9
 home:
   chapter: refine
   note: Three full cuts and four creative passes, each one reviewed by me before the agent went on.
-  stack: [film-bay, film-title-reveal, film-above-below, film-reef, film-energy]
 links:
   - label: Watch the film on YouTube
     url: https://www.youtube.com/watch?v=hw7poE2moXo

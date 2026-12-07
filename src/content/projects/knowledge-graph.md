@@ -2,8 +2,8 @@
 title: Knowledge transformation
 short: A graph-enriched knowledge base that turns an organisation's unstructured information into a foundation for new tools.
 kind: client
-status: ongoing
-period: Current
+status: finished
+period: Until December 2026
 role: AI engineer in a large programme team, building parts of the solution, mainly the front end and the screens shaped by client requirements.
 stack: [Knowledge graphs, Ontologies, Generative AI]
 order: 6
@@ -11,7 +11,7 @@ home:
   chapter: understand
   note: Understanding how a large organisation's information fits together, before anything is built on top of it.
   diagram: knowledge
-noImage: Current client work. The diagram on the home page shows the idea; nothing from the client is shown.
+noImage: Client work. The diagram on the home page shows the idea; nothing from the client is shown.
 ---
 
 ## The problem
