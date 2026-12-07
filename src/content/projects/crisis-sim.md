@@ -6,7 +6,7 @@ status: adopted
 period: Around 2023 to 2024
 role: Part of the small team that built it, contributing a bit of everything.
 stack: [Python, Streamlit, ChatGPT API]
-order: 4
+order: 8
 home:
   chapter: deliver
   note: Adopted by the team it was built for, who used it to prepare scenarios they had been writing by hand.

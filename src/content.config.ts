@@ -8,6 +8,7 @@ import { ARTIFACT_IDS } from './data/artifacts';
 export const STATUSES = {
   ongoing: 'Ongoing',
   'in-progress': 'In progress',
+  paused: 'Paused',
   adopted: 'Adopted by its users',
   demonstrated: 'Demonstrated to clients',
   'daily-use': 'In daily use',

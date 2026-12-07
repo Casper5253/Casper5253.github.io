@@ -3,10 +3,10 @@ title: hx and the Herdr team
 short: Three AI coding agents working as one team, with the routing, review and memory that keep me in control.
 kind: independent
 status: daily-use
-period: October 2026
+period: Since October 2026
 role: Designed and built it, directing AI agents and reviewing their work.
 stack: [Python, Herdr, Claude Code, Codex, OpenCode, pytest]
-order: 1
+order: 3
 home:
   chapter: deliver
   note: Runs every multi-agent session I start, including the ones that built this website.
@@ -26,6 +26,9 @@ facts:
   - label: Bugs found by live runs that unit tests missed
     value: '4'
     source: herdr-orchestration docs/REPORT.md
+  - label: Tests in the full suite
+    value: 2,010 tests and 41 subtests
+    source: herdr-orchestration full suite, 6 December 2026
 artifacts: [hx-article, hx-team, hx-router, hx-cost, hx-compaction]
 ---
 
@@ -45,10 +48,11 @@ hx is a small command-line control plane, standard-library Python with no server
 - **Fix the input before the model.** A task that failed on an unclear brief is retried with a better brief, not a bigger model. Only a real capability failure escalates, one step at a time.
 - **Proactive compaction.** Agents tidy their memory only at a finished task boundary, from a validated checkpoint, and must repeat their next step back before they get new work.
 - **Independent review.** The lead plans, a cheap model implements, and a model from a different vendor reviews.
+- **One team contract.** Briefs, roles, review and a shared playbook (pstack) stay the same across vendors, so a different model can take the next task without learning a new process.
 
 ## Result
 
-It runs every multi-agent session I start, this website included. In one live run a worker's context went from about 310K to 31.6K tokens in the same session, and it then built the next feature by reusing code it had written before the summary.
+It runs every multi-agent session I start, this website included. The team is still Claude Code, Codex and OpenCode, with Devin taking bounded implementation work when the routing picks it. In one live run a worker's context went from about 310K to 31.6K tokens in the same session, and it then built the next feature by reusing code it had written before the summary.
 
 ## What I learned
 

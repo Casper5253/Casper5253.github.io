@@ -6,7 +6,7 @@ status: demonstrated
 period: Deloitte Netherlands
 role: Technical lead and client demonstrations, in a shared project team.
 stack: [Python, LangChain, Generative AI APIs, DAMA-DMBOK]
-order: 3
+order: 7
 home:
   chapter: refine
   note: Demonstrated several times to clients across the Netherlands; each demo was a conversation about what it could and could not do for their data.

@@ -2,11 +2,11 @@
 title: Semiconductor newsletter
 short: A weekly semiconductor briefing for someone I know. The editor keeps the judgment; the tooling does the legwork.
 kind: independent
-status: in-progress
-period: Since September 2026
+status: paused
+period: September 2026, paused December 2026
 role: Designing and building the workflow and tooling. The person who asked for it is the editor.
 stack: [Python, SQLite, HTML]
-order: 9
+order: 13
 home:
   chapter: understand
   note: A real request from someone I know. The first job was working out who reads it and how the editor wants to work, before any code.
@@ -32,7 +32,7 @@ I design and build the workflow and the tooling. The person who asked for it is 
 
 ## Status
 
-In progress. What works today, on practice material: the headline picker and the story review page, each a single file that opens in a browser with no setup; a small Python and SQLite core that keeps every revision, comment and approval; drafting help that proposes edits for the editor to accept or reject, which is technically checked but not yet tried by the editor; and the newsletter's design.
+Paused in December 2026, at my call. What works today, on practice material: the headline picker and the story review page, each a single file that opens in a browser with no setup; a small Python and SQLite core that keeps every revision, comment and approval; drafting help that proposes edits for the editor to accept or reject, which is technically checked but not yet tried by the editor; and the newsletter's design.
 
 Not built yet: collecting real news (the practice headlines are generated, not real articles), the editor's sign-off on the workflow, scheduling and distribution. The first live issues come after that.
 

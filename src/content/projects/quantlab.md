@@ -6,7 +6,7 @@ status: prototype
 period: October 2026
 role: Set the brief, the ambition and the design calls; directed a team of AI agents that wrote the code.
 stack: [Python, pandas, statistics, pytest, Claude Code, Codex, OpenCode]
-order: 2
+order: 4
 home:
   chapter: build
   note: From an idea to a designed, working prototype with verification and controls, in one day.

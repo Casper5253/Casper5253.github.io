@@ -6,7 +6,7 @@ status: ongoing
 period: Current
 role: AI engineer in a large programme team, building parts of the solution, mainly the front end and the screens shaped by client requirements.
 stack: [Knowledge graphs, Ontologies, Generative AI]
-order: 5
+order: 6
 home:
   chapter: understand
   note: Understanding how a large organisation's information fits together, before anything is built on top of it.

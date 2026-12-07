@@ -2,11 +2,11 @@
 title: Personal Finance Cockpit
 short: Five banks and brokers, two currencies, one honest view, with every figure traceable to its source file.
 kind: independent
-status: finished
+status: daily-use
 period: September to October 2026
 role: Designed and built it.
 stack: [Python, FastAPI, SQLite, React, TypeScript]
-order: 8
+order: 10
 home:
   chapter: deliver
   note: Built for my own daily use, local only, with every figure traceable to the file it came from.

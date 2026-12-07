@@ -3,10 +3,10 @@ title: agentmem
 short: One shared, searchable memory for three AI coding tools, so a decision made on Monday is still known on Tuesday.
 kind: independent
 status: daily-use
-period: October 2026
+period: Since October 2026
 role: Designed and built it.
 stack: [Python, SQLite, Obsidian, Claude Code, Codex, OpenCode]
-order: 6
+order: 5
 home:
   chapter: learn
   note: What one agent learned is searchable by the next, labelled as current or historical.
@@ -26,6 +26,12 @@ facts:
   - label: Sessions that never reached the first version's project note
     value: 92 of 213
     source: agent-memory docs/llmwiki-evaluation/LESSONS.md
+  - label: Tests in the agent-memory suite
+    value: 614 tests plus 543 subtests
+    source: agent-memory suite run, 31 October 2026
+  - label: Memory eval harness
+    value: 11 tests over 32 questions, all passing
+    source: agent-memory eval harness, 27 November 2026
 artifacts: [memory-graph]
 ---
 
@@ -50,7 +56,7 @@ The rule I ended up with: sessions are evidence, each project has one status pag
 
 ## Result
 
-Every new session now opens with a short briefing: what the project is for, what works, what's in progress, the key decisions with their reasons, and what's next. Change your mind on Wednesday, and Monday's decision moves to history with the reason it was replaced. The next session only sees the current call, and can still find out why it changed.
+Every new session now opens with a short briefing: what the project is for, what works, what's in progress, the key decisions with their reasons, and what's next. Change your mind on Wednesday, and Monday's decision moves to history with the reason it was replaced. The next session only sees the current call, and can still find out why it changed. The suite has grown to 614 tests plus 543 subtests, and the memory eval harness runs 11 tests over 32 questions.
 
 ## What I learned
 

@@ -13,6 +13,18 @@ import filmTitleReveal from '../assets/film/title-reveal.jpg';
 import filmReef from '../assets/film/reef.jpg';
 import filmEnergy from '../assets/film/music-energy-map.png';
 import memoryGraph from '../assets/agentmem/memory-graph.png';
+import jotariumLanding from '../assets/jotarium/landing.png';
+import jotariumReview from '../assets/jotarium/needs-you.png';
+import jotariumBestiary from '../assets/jotarium/bestiary.png';
+import jotariumSummoning from '../assets/jotarium/summoning.png';
+import jotariumAchievements from '../assets/jotarium/achievements.png';
+import wealthopsAsk from '../assets/wealthops/ask-mas.png';
+import wealthopsDashboard from '../assets/wealthops/dashboard.png';
+import livingWorldTurn from '../assets/living-world/play-turn.png';
+import livingWorldResult from '../assets/living-world/result.png';
+import livingWorldGive from '../assets/living-world/give.png';
+import gardenRainDesktop from '../assets/garden-rain/desktop.png';
+import gardenRainPhone from '../assets/garden-rain/phone.png';
 
 /**
  * Every image the site shows from real work. `print` marks a light document (article page or figure)
@@ -117,6 +129,78 @@ export const ARTIFACTS = {
     title: 'The memory graph', label: 'Notes and how they link',
     caption: 'The notes in the shared memory and the links between them: project hubs with their sessions around them.',
     alt: 'A network graph on a dark background: several hub nodes, each surrounded by dozens of linked smaller nodes.',
+  },
+  'jotarium-landing': {
+    image: jotariumLanding, project: 'jotarium', print: true,
+    title: 'Jotarium.com', label: 'Product and download',
+    caption: 'The Jotarium landing page: "Your work, with a little wonder around the edges", and the download for Windows and Mac.',
+    alt: 'The Jotarium landing page with the headline "Your work, with a little wonder around the edges", the Download Jotarium 1.0.0 button, and a pixel-art fire fox and owlet.',
+  },
+  'jotarium-review': {
+    image: jotariumReview, project: 'jotarium', print: true,
+    title: 'What needs you', label: 'The Review inbox',
+    caption: 'The Needs you inbox on the synthetic talk save: a Decide card for the Friday bake order and a Check card for the bake schedule. Only work that needs a decision reaches this page.',
+    alt: 'Jotarium Needs you page with a Decide card and a Check card, on the synthetic talk save.',
+  },
+  'jotarium-bestiary': {
+    image: jotariumBestiary, project: 'jotarium', print: true,
+    title: 'The bestiary', label: 'Creatures and their lines',
+    caption: 'The Bestiary on the synthetic talk save: the Ember line has three stages discovered, while the Gale, Leaf and Rain lines are still silhouettes.',
+    alt: 'Jotarium Bestiary with three discovered Ember creatures and several silhouette entries.',
+  },
+  'jotarium-summoning': {
+    image: jotariumSummoning, project: 'jotarium', print: true,
+    title: 'Summoning shrine', label: 'A pull and its result',
+    caption: 'The Summoning Shrine on the synthetic talk save, with the summon options and the latest saved result.',
+    alt: 'Jotarium Summoning Shrine with summon options and the latest result on the right.',
+  },
+  'jotarium-achievements': {
+    image: jotariumAchievements, project: 'jotarium', print: true,
+    title: 'Achievements', label: 'Progress on the profile',
+    caption: 'The profile achievements on the synthetic talk save: 40 of 565 earned. The rest are the long tail of work milestones.',
+    alt: 'Jotarium profile achievements page with 40 of 565 earned on the synthetic talk save.',
+  },
+  'wealthops-ask': {
+    image: wealthopsAsk, project: 'wealthops', print: true,
+    title: 'Ask MAS', label: 'A question and its sources',
+    caption: 'The Ask MAS tab on seeded mock data: a plain-language question, the activity it matched, and the route to the graph answer. No client data is shown.',
+    alt: 'WealthOps Ask MAS tab with a question form, suggested questions and a date field, marked Seeded / mock data only.',
+  },
+  'wealthops-dashboard': {
+    image: wealthopsDashboard, project: 'wealthops', print: true,
+    title: 'Advisor dashboard', label: 'Seeded client book',
+    caption: 'The advisor dashboard on mock clients: total assets, allocation against target, and the items that need attention. Every figure is synthetic.',
+    alt: 'WealthOps dashboard on two mock clients, with allocation bars and recent activity, marked Demo data.',
+  },
+  'livingworld-turn': {
+    image: livingWorldTurn, project: 'living-world', print: false, dark: true,
+    title: 'A turn in Thornwick', label: 'People, coin and choices',
+    caption: 'A turn in the play page: who is in the homes, the suggested actions, and the narrator explaining what changed since the last move.',
+    alt: 'Living World play page with a list of villagers, three suggested actions, an input box and a narrator panel.',
+  },
+  'livingworld-result': {
+    image: livingWorldResult, project: 'living-world', print: true,
+    title: 'The end of a run', label: 'A short result screen',
+    caption: 'The result screen after a blind-read session: one right out of eight decided, which is not better than chance.',
+    alt: 'Living World result screen reading one right out of eight decided, not better than chance, with a Start over button.',
+  },
+  'livingworld-give': {
+    image: livingWorldGive, project: 'living-world', print: false, dark: true,
+    title: 'A failed promise', label: 'The journal remembers',
+    caption: 'Trying to give Cedric a coin with none in hand: the narrator and the journal both record the attempt, so the town can remember it later.',
+    alt: 'Living World play page showing a failed attempt to give Cedric one coin, with the journal below.',
+  },
+  'gardenrain-desktop': {
+    image: gardenRainDesktop, project: 'garden-rain', print: true,
+    title: 'Garden rain at desktop width', label: 'The map and the forecast',
+    caption: 'The rain page at desktop width: 47 NEA forecast areas with their chance of rain, the radar legend, and the forecast time slider.',
+    alt: 'Garden rain desktop page with a map of Singapore forecast areas each showing 45 percent, a radar legend and a forecast slider.',
+  },
+  'gardenrain-phone': {
+    image: gardenRainPhone, project: 'garden-rain', print: true,
+    title: 'Garden rain on a phone', label: 'Built for one hand',
+    caption: 'The same page at phone width: the area card and the no-forecast state, with the map still readable.',
+    alt: 'Garden rain phone page with the Ang Mo Kio area card showing no forecast for this time and the map behind it.',
   },
 } satisfies Record<string, Artifact>;
 

@@ -12,7 +12,7 @@ import '../styles/pages.css';
 const allProjects = await getCollection('projects');
 const projectById = new Map(allProjects.map((entry) => [entry.id, entry]));
 // The CV prints a short list of independent work, built from the same collection as the site.
-const selectedIds = ['hx', 'quantlab', 'agentmem', 'film'];
+const selectedIds = ['jotarium', 'wealthops', 'hx', 'agentmem', 'quantlab', 'film'];
 const selectedWork = selectedIds
   .map((id) => projectById.get(id))
   .filter((entry) => entry && entry.data.caseStudy !== false)
@@ -20,7 +20,7 @@ const selectedWork = selectedIds
     const data = entry!.data;
     let url = data.repo;
     if (!url && data.article) url = new URL(href(data.article.href), Astro.site).href;
-    if (!url) url = data.links.find((link) => link.url.startsWith('https://www.youtube.com'))?.url ?? PROFILE.links.film;
+    if (!url) url = data.links.find((link) => link.url.startsWith('https://www.youtube.com'))?.url ?? new URL(href(`/work/${entry!.id}/`), Astro.site).href;
     return { title: data.title, short: data.short, status: STATUSES[data.status], url: url! };
   });
 ---

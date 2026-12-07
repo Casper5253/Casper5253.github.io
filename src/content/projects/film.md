@@ -6,7 +6,7 @@ status: finished
 period: September to October 2026
 role: Director and producer. The agent (Codex) did the editing through Resolve's scripting interface.
 stack: [DaVinci Resolve, Python, Codex]
-order: 7
+order: 9
 home:
   chapter: refine
   note: Three full cuts and four creative passes, each one reviewed by me before the agent went on.

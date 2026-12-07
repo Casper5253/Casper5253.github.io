@@ -25,7 +25,7 @@ export const PROFILE = {
   personal:
     'Away from work I read a lot of fantasy and science fiction, build LEGO, dance, and make videos. Mostly I just like making things. Some of them even turn out to be useful.',
   summary:
-    'Consultant in AI and data with a background in data engineering, analytics and data management, mostly in financial services. I work from the first conversation with the people who have the problem to a solution they use: discovery, a first working version, refinement with real feedback, and delivery. Outside client work I build and run a team of AI coding agents with routing, review and shared memory, and use it to take ideas to working, verified prototypes quickly.',
+    'Consultant in AI and data with a background in data engineering, analytics and data management, mostly in financial services. I work from the first conversation with the people who have the problem to a solution they use: discovery, a first working version, refinement with real feedback, and delivery. Outside client work I build and run a team of AI coding agents with routing, review and shared memory, and use it to take ideas to working, verified prototypes quickly. In November 2026 that team shipped Jotarium, a task tracker for Windows and Mac.',
   experience: [
     {
       org: 'Deloitte',
@@ -73,9 +73,9 @@ export const PROFILE = {
   languages: ['Dutch', 'English'],
   skills: [
     { group: 'Data and AI', items: ['Python', 'SQL', 'Data engineering', 'Analytics', 'Data management and data quality (DAMA-DMBOK)', 'Generative AI applications', 'LangChain', 'Streamlit', 'Knowledge graphs and ontologies'] },
-    { group: 'Agentic engineering', items: ['Multi-agent coding workflows (Claude Code, Codex, OpenCode)', 'Model routing and evaluation', 'Automated review and verification'] },
+    { group: 'Agentic engineering', items: ['Multi-agent coding workflows (Claude Code, Codex, OpenCode)', 'Model routing and evaluation', 'Automated review and verification', 'Shipping a desktop product with an agent team (Jotarium)'] },
     { group: 'Working with people', items: ['Requirements discovery', 'Workshops and training', 'Stakeholder management up to C-suite', 'Leading small project teams', 'Coaching'] },
   ],
   /** Unfinished concepts, mentioned for range only. */
-  alsoExploring: ['A paper-trading engine', 'A reading dashboard', 'A usage overlay for AI subscriptions', 'A world-building tool'],
+  alsoExploring: ['A reading dashboard', 'A world-building tool'],
 } as const;
