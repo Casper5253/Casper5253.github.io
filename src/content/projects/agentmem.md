@@ -27,8 +27,8 @@ facts:
     value: 92 of 213
     source: agent-memory docs/llmwiki-evaluation/LESSONS.md
   - label: Tests in the agent-memory suite
-    value: 614 tests plus 543 subtests
-    source: agent-memory suite run, 31 October 2026
+    value: 693 tests passed, 1 skipped
+    source: agent-memory pytest run, 13 December 2026
   - label: Memory eval harness
     value: 11 tests over 32 questions, all passing
     source: agent-memory eval harness, 27 November 2026
@@ -56,7 +56,7 @@ The rule I ended up with: sessions are evidence, each project has one status pag
 
 ## Result
 
-Every new session now opens with a short briefing: what the project is for, what works, what's in progress, the key decisions with their reasons, and what's next. Change your mind on Wednesday, and Monday's decision moves to history with the reason it was replaced. The next session only sees the current call, and can still find out why it changed. The suite has grown to 614 tests plus 543 subtests, and the memory eval harness runs 11 tests over 32 questions.
+Every new session now opens with a short briefing: what the project is for, what works, what's in progress, the key decisions with their reasons, and what's next. Change your mind on Wednesday, and Monday's decision moves to history with the reason it was replaced. The next session only sees the current call, and can still find out why it changed. The suite has grown to 693 tests, with 1 skipped, and the project check now runs a test-quality gate. The memory eval harness runs 11 tests over 32 questions.
 
 ## What I learned
 

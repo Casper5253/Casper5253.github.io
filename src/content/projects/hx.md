@@ -1,6 +1,6 @@
 ---
 title: hx and the Herdr team
-short: Three AI coding agents working as one team, with the routing, review and memory that keep me in control.
+short: Four AI coding agents working as one team, with the routing, review and memory that keep me in control.
 kind: independent
 status: daily-use
 period: Since October 2026
@@ -15,26 +15,26 @@ repo: https://github.com/Casper5253/herdr-orchestration
 article:
   title: Herding three coding agents on one budget
   href: /writing/hx/
-  standfirst: We put Claude, Codex and OpenCode side by side in one terminal and let them work as a team. The hard part turned out to be bookkeeping.
+  standfirst: We put Claude, Codex, OpenCode and Devin side by side in one terminal and let them work as a team. The hard part turned out to be bookkeeping.
 facts:
   - label: Worker context after a protected compaction
     value: 310K to 31.6K tokens, same session
-    source: herdr-orchestration docs/REPORT.md
+    source: herdr-orchestration docs/paper/hx-paper.html
   - label: Coding models benchmarked before routing
     value: '7, on five tasks with checked graders'
     source: herdr-orchestration bench/RESULTS.md, 2026-10-16
   - label: Bugs found by live runs that unit tests missed
-    value: '4'
-    source: herdr-orchestration docs/REPORT.md
+    value: '11'
+    source: herdr-orchestration docs/paper/hx-paper.html
   - label: Tests in the full suite
-    value: 2,010 tests and 41 subtests
-    source: herdr-orchestration full suite, 6 December 2026
+    value: 2,296 tests and 41 subtests
+    source: herdr-orchestration full suite, 16 December 2026
 artifacts: [hx-article, hx-team, hx-router, hx-cost, hx-compaction]
 ---
 
 ## The problem
 
-I run three AI coding agents side by side: Claude Code, Codex and OpenCode, each on its own subscription, each good at different things, each with a quota that runs out at an awkward moment. Running them in one terminal workspace (Herdr, a tmux-style multiplexer for agents) was easy. Making them behave like a team without me watching every pane was not. Who takes the next task? On which model? And what happens when a long session fills its memory with yesterday's work?
+I run four AI coding agents side by side: Claude Code, Codex, OpenCode and Devin, each on its own subscription, each good at different things, each with a quota that runs out at an awkward moment. Running them in one terminal workspace (Herdr, a tmux-style multiplexer for agents) was easy. Making them behave like a team without me watching every pane was not. Who takes the next task? On which model? And what happens when a long session fills its memory with yesterday's work?
 
 ## My role
 
@@ -52,8 +52,8 @@ hx is a small command-line control plane, standard-library Python with no server
 
 ## Result
 
-It runs every multi-agent session I start, this website included. The team is still Claude Code, Codex and OpenCode, with Devin taking bounded implementation work when the routing picks it. In one live run a worker's context went from about 310K to 31.6K tokens in the same session, and it then built the next feature by reusing code it had written before the summary.
+It runs every multi-agent session I start, this website included. The team runs Claude Code, Codex, OpenCode and Devin under one contract, with routing that picks the worker, model and effort. In one live run a worker's context went from about 310K to 31.6K tokens in the same session, and it then built the next feature by reusing code it had written before the summary.
 
 ## What I learned
 
-Tests prove the code; only a real run proves the system. Live runs found four bugs the unit tests could not, from terminal line wrapping to an installer that mangled a character. And most agent failures were an unclear brief or missing context, not a weak model.
+Tests prove the code; only a real run proves the system. Live runs found eleven bugs the unit tests could not, from terminal line wrapping to an installer that mangled a character. And most agent failures were an unclear brief or missing context, not a weak model.

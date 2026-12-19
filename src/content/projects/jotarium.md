@@ -3,7 +3,7 @@ title: Jotarium
 short: 'A task tracker that turns the work into a small adventure: quests, XP, a party, and a town that remembers.'
 kind: independent
 status: daily-use
-period: 1.0 released November 2026
+period: Since November 2026
 role: Set the product and the rules, directed the agent team that built it, and reviewed every change.
 stack: [TypeScript, React, SQLite, Node.js, Playwright]
 order: 1
@@ -16,14 +16,17 @@ links:
     url: https://jotarium.com
 facts:
   - label: Version shipped
-    value: 1.0.0
-    source: jotarium.com download page
+    value: 1.0.1
+    source: jotarium.com version.json, 15 December 2026
+  - label: First release
+    value: 1.0.0 on 24 November 2026
+    source: jotarium-website release commit c3cfa00
+  - label: First update
+    value: 1.0.1 on 15 December 2026
+    source: jotarium-website release commit b9af2a0
   - label: Browser tests at the 1.0 cut
     value: 223 Playwright cases
     source: Jotarium 1.0 release checklist, 9 November 2026
-  - label: Released
-    value: 24 November 2026
-    source: the 27 November talk slides
 artifacts: [jotarium-landing, jotarium-review, jotarium-bestiary, jotarium-summoning, jotarium-achievements]
 ---
 
@@ -45,7 +48,7 @@ I set the product direction, the design and the rules of the game layer, and dir
 
 ## Result
 
-Jotarium 1.0 shipped on 24 November 2026 as a free desktop app for Windows and Mac. The release has a hash-pinned pipeline for both platforms and an install proof that ran before the cut. At the 1.0 cut the browser suite held 223 Playwright cases. The product site carries the download, a getting-started guide, release notes and an FAQ.
+Jotarium 1.0 shipped on 24 November 2026 as a free desktop app for Windows and Mac. The release has a hash-pinned pipeline for both platforms and an install proof that ran before the cut. At the 1.0 cut the browser suite held 223 Playwright cases. The first update, 1.0.1, arrived on 15 December 2026 with reworked Tasks, Needs you and Notice Board screens, faster accepting, and saves that carry over. The product site carries the download, a getting-started guide, release notes and an FAQ.
 
 ## What I learned
 

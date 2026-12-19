@@ -15,8 +15,8 @@ facts:
     value: 12 villagers over a 90-day year; you enter on day 10
     source: Living World README
   - label: Tests passing in the current build
-    value: 243 passed, 14 skipped, 33 subtests
-    source: Living World phase_0_2 test run, 6 December 2026
+    value: 270 passed
+    source: Living World phase_0_2 test run, 13 December 2026
   - label: Story signatures reproduced in the audit
     value: '200'
     source: Living World reproducibility audit, 27 November 2026
@@ -36,11 +36,11 @@ I designed the simulation rules and the play loop, and directed the agents that 
 - **A year without you.** Twelve villagers live a 90-day year in Thornwick. Plans, obligations, debts, hunger, scarcity, wolves and story arcs move on their own.
 - **You arrive on day 10.** You act through a local web page, and the town reacts to what you did, not only to what you said.
 - **Deterministic underneath.** The simulation is reproducible from a seed. A narrator writes each branch as prose, and a validator rejects scores, out-of-order days, unlogged feelings and other slips.
-- **No graph retrieval in this build.** It is a deterministic simulator plus a prose narrator. I am not claiming a retrieval system that is not there.
+- **Graph memory in progress.** The phase 0.3 prototype puts the event log into a graph: a person knows an event only through witnesses and tellings, and a why-trace page shows the path. It sits beside the play build, not in it yet.
 
 ## Result
 
-The current build passes 243 tests and skips 14, and a reproducibility audit reproduced 200 story signatures. It runs locally, from `phase_0_2/play.cmd`, with no public link yet.
+The current play build (phase 0.2) passes 270 tests, and a reproducibility audit reproduced 200 story signatures. It runs locally, from `phase_0_2/play.cmd`, with no public link yet. Phase 0.3, in progress, adds the graph memory prototype and a why-trace page.
 
 ## What I learned
 

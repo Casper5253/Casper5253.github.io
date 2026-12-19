@@ -34,7 +34,7 @@ export const PROFILE = {
       period: 'September 2025 to now',
       points: [
         'Consultant from September 2025; Senior Consultant since September 2026.',
-        'AI engineer in a large knowledge-transformation programme: helping build a graph-enriched knowledge base on an ontology and knowledge graph, with a focus on the front end and the screens shaped by client requirements.',
+        'AI engineer in a large knowledge-transformation programme until December 2026: helped build a graph-enriched knowledge base on an ontology and knowledge graph, with a focus on the front end and the screens shaped by client requirements.',
         'Financial services focus, especially banking. Works with stakeholders from junior team members to senior leadership; leads small project teams, coaches and gives trainings.',
       ],
     },
@@ -73,7 +73,7 @@ export const PROFILE = {
   languages: ['Dutch', 'English'],
   skills: [
     { group: 'Data and AI', items: ['Python', 'SQL', 'Data engineering', 'Analytics', 'Data management and data quality (DAMA-DMBOK)', 'Generative AI applications', 'LangChain', 'Streamlit', 'Knowledge graphs and ontologies'] },
-    { group: 'Agentic engineering', items: ['Multi-agent coding workflows (Claude Code, Codex, OpenCode)', 'Model routing and evaluation', 'Automated review and verification', 'Shipping a desktop product with an agent team (Jotarium)'] },
+    { group: 'Agentic engineering', items: ['Multi-agent coding workflows (Claude Code, Codex, OpenCode, Devin)', 'Model routing and evaluation', 'Automated review and verification', 'Shipping a desktop product with an agent team (Jotarium)'] },
     { group: 'Working with people', items: ['Requirements discovery', 'Workshops and training', 'Stakeholder management up to C-suite', 'Leading small project teams', 'Coaching'] },
   ],
   /** Unfinished concepts, mentioned for range only. */

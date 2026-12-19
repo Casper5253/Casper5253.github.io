@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Field report: running Claude, Codex and OpenCode as one team on one budget, with hx for routing, quota and compaction.">
+<meta name="description" content="Field report: running Claude, Codex, OpenCode and Devin as one team on one budget, with hx for routing, quota and compaction.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Herding Three Coding Agents">
-<meta property="og:description" content="Field report: running Claude, Codex and OpenCode as one team on one budget, with hx for routing, quota and compaction.">
+<meta property="og:description" content="Field report: running Claude, Codex, OpenCode and Devin as one team on one budget, with hx for routing, quota and compaction.">
 <meta property="og:url" content="https://casper5253.github.io/writing/hx/">
 <meta property="og:image" content="https://casper5253.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -169,7 +169,7 @@ header.top > *, article > *, section > *, .prose > * { min-width: 0; }
 <header class="top col">
   <div class="kicker">Field report · Multi-agent coding</div>
   <h1>Herding three coding agents on one budget</h1>
-  <p class="dek">We put Claude, Codex and OpenCode side by side in one terminal and let them work as a team. The hard part turned out to be bookkeeping: who does which job, which model to pay for, and when an agent should forget.</p>
+  <p class="dek">We put Claude, Codex, OpenCode and Devin side by side in one terminal and let them work as a team. The hard part turned out to be bookkeeping: who does which job, which model to pay for, and when an agent should forget.</p>
   <div class="byline"><span><b>October 2026</b></span><span>14 min read</span><span>Windows 11 · Herdr 0.9 · three subscriptions</span></div>
 </header>
 
@@ -375,22 +375,22 @@ herdr agent prompt hx-codex <span class="s">'[team from hx-claude] Review T1. Ru
   <div class="layers">
     <div class="layer"><div class="life">Conversation<small>minutes to hours</small><div class="bar-life" style="width:18%"></div></div><p>Everything the agent is holding right now. Cheap to add to, expensive to keep. Compacted at task boundaries.</p><span class="where">each agent's own session</span></div>
     <div class="layer"><div class="life">Task checkpoint<small>one task</small><div class="bar-life" style="width:50%"></div></div><p>What one task decided, broke and still needs. Written by the agent doing the work, checked by <code>hx</code> before any compaction.</p><span class="where">.hx/checkpoints/ in the project</span></div>
-    <div class="layer"><div class="life">Knowledge vault<small>permanent</small><div class="bar-life" style="width:100%"></div></div><p>Decisions and lessons worth keeping across projects, in an Obsidian notebook all three agents can search. Old decisions are marked superseded, never deleted.</p><span class="where">Obsidian vault, one note per project</span></div>
+    <div class="layer"><div class="life">Knowledge vault<small>permanent</small><div class="bar-life" style="width:100%"></div></div><p>Decisions and lessons worth keeping across projects, in an Obsidian notebook all four agents can search. Old decisions are marked superseded, never deleted.</p><span class="where">Obsidian vault, one note per project</span></div>
   </div>
   <div class="prose">
-    <p>The vault is plain Markdown files in folders, readable by people and by all three agents. Every session is captured as a dated note. A separate pass folds what was learned into one current note per project. When an early assumption about how OpenCode meters its budget turned out to be wrong, the old decision stayed in the note, marked superseded, next to the correction. An agent reading the note later sees both, and why one replaced the other. How that memory works, and why it took a month, is its own story: <a href="../agentmem/">Goldfish no more</a>.</p>
+    <p>The vault is plain Markdown files in folders, readable by people and by all four agents. Every session is captured as a dated note. A separate pass folds what was learned into one current note per project. When an early assumption about how OpenCode meters its budget turned out to be wrong, the old decision stayed in the note, marked superseded, next to the correction. An agent reading the note later sees both, and why one replaced the other. How that memory works, and why it took a month, is its own story: <a href="../agentmem/">Goldfish no more</a>.</p>
   </div>
 </section>
 
 <section class="wide">
-  <div class="col"><h2>One skill, three agents</h2></div>
+  <div class="col"><h2>One skill, four agents</h2></div>
   <div class="col prose">
     <p>All of this behaviour has to live somewhere the agents will read it. Each agent supports <em>skills</em>: a folder holding a Markdown file of instructions, which the agent loads when a task matches the skill's description. The catch is that each vendor looks for skills in its own folder, so a skill written for Claude is invisible to Codex.</p>
     <p>We didn't have to solve this ourselves. <a href="https://github.com/cursor/plugins/tree/main/pstack">pstack</a>, a skill collection by Lauren Tan, already keeps every skill in one source folder and ships a sync script that copies each one to every agent's location, then checks the copies match. We added the team's two skills, the collaboration rules and the router playbook, to that folder, and pstack's sync delivers them alongside its own.</p>
   </div>
   <figure>
-    <div class="svgwrap"><svg id="fan" viewBox="0 0 960 232" role="img" aria-label="One skills folder synced to three agents."></svg></div>
-    <figcaption><b>Write once, sync to three places.</b> pstack's sync script does the copying. Claude and OpenCode happen to read the same folder; Codex reads its own. After every sync the script compares the copies and fails loudly if they differ.</figcaption>
+    <div class="svgwrap"><svg id="fan" viewBox="0 0 960 310" role="img" aria-label="One skills folder synced to four agents."></svg></div>
+    <figcaption><b>Write once, sync to four agents.</b> pstack's sync script does the copying. Claude and OpenCode happen to read the same folder; Codex and Devin each read their own. After every sync the script compares the copies and fails loudly if they differ.</figcaption>
   </figure>
   <div class="col prose">
     <p>"The file was copied" and "the agent loaded it" turned out to be different things. One skill was copied correctly and then ignored, because its one-line description contained a colon followed by a space, which broke the YAML header at the top of the file. The agent fell back to the file's heading and never matched the skill to a task. Now we confirm that each skill appears in each agent's own debug listing, not just that the file exists.</p>
@@ -411,7 +411,7 @@ herdr agent prompt hx-codex <span class="s">'[team from hx-claude] Review T1. Ru
 
 <section class="col">
   <hr class="end">
-  <p class="foot">The setup runs on Windows 11 with Herdr 0.9, Claude Code, Codex CLI 0.163 and OpenCode on its Go plan. <code>hx</code> is a few thousand lines of standard-library Python with 240 tests. Benchmark costs are single runs on small tasks: good for spotting broken models, weak for ranking close ones. The context chart is an illustration; every other number comes from logs of real runs.</p>
+  <p class="foot">The setup runs on Windows 11 with Herdr 0.9, Claude Code, Codex CLI 0.179, OpenCode on its Go plan and Devin. <code>hx</code> is about 20,000 lines of standard-library Python with 2,296 tests. Benchmark costs are single runs on small tasks: good for spotting broken models, weak for ranking close ones. The context chart is an illustration; every other number comes from logs of real runs.</p>
 </section>
 
 </article>
@@ -518,15 +518,16 @@ herdr agent prompt hx-codex <span class="s">'[team from hx-claude] Review T1. Ru
       el("text", { x: x + 16, y: y + 26, fill: col || C.ink, "font-size": 16, "font-weight": 700 }, s, title);
       el("text", { x: x + 16, y: y + 47, fill: C.muted, "font-size": 13, "font-family": C.mono }, s, sub);
     }
-    var ys = [8, 86, 164];
-    [C.lead, C.oc, C.codex].forEach(function (col, i) {
-      el("path", { d: "M280,116 C390,116 380," + (ys[i] + 30) + " 490," + (ys[i] + 30), fill: "none", stroke: col, "stroke-width": 2 }, s);
+    var ys = [8, 86, 164, 242];
+    [C.lead, C.oc, C.codex, C.ink].forEach(function (col, i) {
+      el("path", { d: "M280,155 C390,155 380," + (ys[i] + 30) + " 490," + (ys[i] + 30), fill: "none", stroke: col, "stroke-width": 2 }, s);
     });
-    box(20, 82, 260, 68, "One source folder", "~/.agents/pstack/local");
-    el("text", { x: 385, y: 108, fill: C.muted, "font-size": 13, "text-anchor": "middle", "font-family": C.mono }, s, "sync.py");
+    box(20, 121, 260, 68, "Two source folders", "pstack + ~/.agents/skills");
+    el("text", { x: 385, y: 147, fill: C.muted, "font-size": 13, "text-anchor": "middle", "font-family": C.mono }, s, "sync.py");
     box(490, ys[0], 210, 60, "Claude", "~/.claude/skills", C.lead);
     box(490, ys[1], 210, 60, "OpenCode", "~/.claude/skills", C.oc);
     box(490, ys[2], 210, 60, "Codex", "~/.codex/skills", C.codex);
+    box(490, ys[3], 210, 60, "Devin", "%APPDATA%/devin/skills", C.ink);
     el("text", { x: 726, y: 34, fill: C.ink, "font-size": 14 }, s, "loads a skill when the task");
     el("text", { x: 726, y: 52, fill: C.ink, "font-size": 14 }, s, "matches its description");
     el("text", { x: 726, y: 112, fill: C.muted, "font-size": 13 }, s, "sync.py --check compares");
@@ -548,7 +549,7 @@ herdr agent prompt hx-codex <span class="s">'[team from hx-claude] Review T1. Ru
         else {
           if (fail === "capability") { trail.push("cause: capability"); strong = true; } else trail.push("no failure");
           if (kind === "trivial") { trail.push("trivial"); big = "The lead does it"; why = "Writing a brief would cost more than making the change."; col = C.lead; }
-          else if (kind === "review") { trail.push("review"); big = "Codex · gpt-6.1-sol · high effort"; why = "Reviews go to a different vendor than the author, on its strongest model."; col = C.codex; }
+          else if (kind === "review") { trail.push("review"); big = "Codex · gpt-6.2-sol · high effort"; why = "Reviews go to a different vendor than the author, on its strongest model."; col = C.codex; }
           else if (kind === "architecture") { trail.push("design"); big = "Claude, the lead"; why = "Design decisions stay with the agent that owns the plan."; col = C.lead; }
           else {
             trail.push("pool " + p + "%");
@@ -559,7 +560,7 @@ herdr agent prompt hx-codex <span class="s">'[team from hx-claude] Review T1. Ru
               col = C.oc;
             } else {
               trail.push("pool near limit", "fallback: codex");
-              big = strong ? "Codex · gpt-6.1-sol · medium" : "Codex · gpt-6-luna · medium";
+              big = strong ? "Codex · gpt-6.2-sol · medium" : "Codex · gpt-6-luna · medium";
               why = "OpenCode is close to its limit, so the work moves to Codex in its own visible window. Claude stays reserved for judgment.";
               col = C.codex;
             }

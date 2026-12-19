@@ -20,7 +20,7 @@ Large organisations keep most of what they know in unstructured form: documents,
 
 ## My role
 
-I am an AI engineer in a large programme team at Deloitte Singapore. I help build the solution, with a focus on the front end: the screens people work in, shaped by what the client needs from them. The ontology, the graph and the wider programme are the work of the whole team.
+I was an AI engineer in a large programme team at Deloitte Singapore until December 2026. I helped build the solution, with a focus on the front end: the screens people work in, shaped by what the client needs from them. The ontology, the graph and the wider programme were the work of the whole team.
 
 ## Approach
 
@@ -31,4 +31,4 @@ I am an AI engineer in a large programme team at Deloitte Singapore. I help buil
 
 ## Status
 
-Ongoing. The foundation is being built now, and the downstream applications are still to come. This page will say more when there is more that can be said.
+Finished in December 2026. I worked on the front end and the screens shaped by client requirements until the programme ended. The ontology, the graph and the wider programme were the work of the whole team.

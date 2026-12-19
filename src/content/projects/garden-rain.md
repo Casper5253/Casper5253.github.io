@@ -24,8 +24,8 @@ facts:
     value: Python 3.11, standard library only
     source: sg-rain README
   - label: Tests passing at the current cut
-    value: 261 passed, 1 skipped, 26 subtests
-    source: sg-rain pytest run, 6 December 2026
+    value: 272 passed
+    source: sg-rain pytest run, 13 December 2026
 artifacts: [gardenrain-desktop, gardenrain-phone]
 ---
 
@@ -41,12 +41,13 @@ I set the product and the method, and directed the agents that built the ingest,
 
 - **One job, every 15 minutes.** A scheduled job fetches radar, two-hour forecasts and rainfall from data.gov.sg, scores the forecasts it froze earlier, and publishes a static site.
 - **The map is the answer.** All 47 NEA forecast areas carry a calibrated chance of rain for the next two hours, with radar and a time slider for past and forecast frames.
+- **Future frames show their uncertainty.** As lead time grows, the forecast band spreads and fades instead of sliding today's rain forward as sharp shapes. Every radar frame is kept in an append-only archive.
 - **Standard library only.** The code needs Python 3.11 and no third-party runtime package, so there is no server to keep alive.
 - **Local for now.** It runs on my own machine. There is no live link while the hosting decision stays open.
 
 ## Result
 
-The current cut passes 261 tests and skips 1, plus 26 subtests. The page is built for a phone first, with a labeled build stamp, an honest stale state and a method page that explains the calibration.
+The current cut passes 272 tests. The page is built for a phone first, with a labeled build stamp, an honest stale state and a method page that explains the calibration.
 
 ## What I learned
 
