@@ -26,7 +26,7 @@ I designed and built it.
 - **Local only.** No bank connections, no cloud, no fetched rates. A rate comes from a statement or from me, with its date and source.
 - **Every number traceable** to the file, and the row or page, it came from.
 - **Partial is a state, not an error.** A total missing one exchange rate is shown, labelled partial, with the reason.
-- **Private by design.** Real data never enters version control. The tests use synthetic data. One of the AI agents was never allowed to open my files. The two that checked results against real data were not allowed to copy any of it into code, tests, logs or messages.
+- **Private by design.** Real data never enters version control.
 
 ## Result
 
