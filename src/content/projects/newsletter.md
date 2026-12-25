@@ -32,9 +32,9 @@ I design and build the workflow and the tooling. The person who asked for it is 
 
 ## Status
 
-Paused in December 2026, at my call. What works today, on practice material: the headline picker and the story review page, each a single file that opens in a browser with no setup; a small Python and SQLite core that keeps every revision, comment and approval; drafting help that proposes edits for the editor to accept or reject, which is technically checked but not yet tried by the editor; and the newsletter's design.
+Paused in December 2026, at my call. What works today: the first list of real stories for the editor to choose from, 32 developments from one week in October, is ready to send. Built before that, on practice material: the headline picker and the story review page, each a single file that opens in a browser with no setup; a small Python and SQLite core that keeps every revision, comment and approval; drafting help that proposes edits for the editor to accept or reject, which is technically checked but not yet tried by the editor; and the newsletter's design.
 
-Not built yet: collecting real news (the practice headlines are generated, not real articles), the editor's sign-off on the workflow, scheduling and distribution. The first live issues come after that.
+Not there yet: the editor's first real picks and sign-off on the workflow, scheduling and distribution. The first live issues come after that.
 
 ## What I learned
 

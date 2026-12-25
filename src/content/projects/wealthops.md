@@ -11,12 +11,12 @@ home:
   chapter: refine
   note: 'A prototype shaped by hard rules: every answer stays inside its citations, and ambiguity is refused.'
 facts:
-  - label: MAS provisions recorded verbatim
-    value: '39'
-    source: WealthOps MAS text record, 17 November 2026
-  - label: Effective dates matched in the SSO cross-check
+  - label: Provisions in the policy graph
+    value: 39 (33 from statutes, 6 from MAS)
+    source: WealthOps policy graph, 21 November 2026
+  - label: Evaluation cases passed, five runs each
     value: 31 of 31
-    source: WealthOps MAS cross-check, 17 November 2026
+    source: WealthOps evals v3, 12 November 2026
   - label: Tests passing
     value: '432'
     source: WealthOps test suite, 21 November 2026
@@ -33,14 +33,14 @@ I set the scope and the safety rules, and directed the agents that built the pol
 
 ## How it works
 
-- **Rules recorded verbatim.** The policy graph holds the official wording of each provision and the date it came into force.
+- **Every rule has a source.** The policy graph holds each provision with its title, its dates and a link to the official text. The wording of MAS documents stays on my own machine.
 - **Intent binding.** A question has to resolve to one activity. Negated or mixed requests are refused with a fixed code instead of a guess.
 - **Citations resolve.** Each answer is bound to the quoted provisions it used, and an unbound sentence is dropped.
 - **Tenant isolation and key validation.** A write needs one explicit client proposal and a valid key. An empty digest refuses unless demo mode is on.
 
 ## Result
 
-A working flagship prototype: 39 provisions recorded, 31 of 31 effective dates matched in the SSO cross-check, and 432 tests passing. The Ask MAS tab walks the policy graph and shows the sources beside a plain keyword search for comparison.
+A working flagship prototype: 39 provisions in the graph, 31 of 31 evaluation cases passed, and 432 tests passing. The Ask MAS tab walks the policy graph and shows the sources beside a plain keyword search for comparison.
 
 ## What I learned
 

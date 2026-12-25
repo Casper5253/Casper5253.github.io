@@ -19,13 +19,13 @@ article:
 facts:
   - label: From one-page brief to working lab
     value: about 6.5 hours
-    source: QuantLab git history, 11:35 to 18:09
+    source: QuantLab session record and git history, 11:35 to 18:09
   - label: Famous strategies tested
     value: 13; 12 can't tell, 1 doesn't work
     source: QuantLab registry/campaigns/C1.json
   - label: Agreement between the engine and a second engine written blind
     value: max difference 4e-16
-    source: QuantLab tests/test_differential.py
+    source: QuantLab final evidence index
 artifacts: [ql-article, ql-timeline, ql-hurdles]
 noImage: The repository is private; the article and its figures are public.
 ---
